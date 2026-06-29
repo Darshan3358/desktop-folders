@@ -1,0 +1,9 @@
+/* Admin Style customizations for Emirates Logistics theme */
+.post-type-news #postdivrich {
+    margin-bottom: 20px;
+}
+.emirates-meta-box {
+    padding: 15px;
+    background: #fdfdfd;
+    border: 1px solid #ccd0d4;
+}

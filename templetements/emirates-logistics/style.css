@@ -1,0 +1,21 @@
+/*
+Theme Name: Emirates Logistics
+Theme URI: https://emirateslogistics.com
+Author: Emirates Logistics Team
+Author URI: https://emirateslogistics.com
+Description: Custom WordPress theme for Emirates Logistics with full Elementor support. Modern, responsive design for logistics and supply chain company.
+Version: 1.0.0
+Requires at least: 5.0
+Tested up to: 6.4
+Requires PHP: 7.4
+License: GPL v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: emirates-logistics
+Domain Path: /languages
+Tags: custom-background, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready, elementor, logistics, corporate
+
+This theme, like WordPress, is licensed under the GPL.
+Use it to make something cool, have fun, and share what you've learned with others.
+*/
+
+@import url('assets/css/home.min.css');

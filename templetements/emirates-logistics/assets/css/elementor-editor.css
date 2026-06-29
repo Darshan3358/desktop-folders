@@ -1,0 +1,7 @@
+/* Elementor Editor specific tweaks */
+.elementor-editor-active .loader-first {
+    display: none !important;
+}
+.elementor-editor-active .alert-warnning {
+    display: none !important;
+}
